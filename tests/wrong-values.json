@@ -1,0 +1,9 @@
+{
+  "brand": "Audi",
+  "model": "A4",
+  "year": 1500,
+  "priceUsd": -100,
+  "bodyType": "spaceship",
+  "fuelType": "petrol",
+  "horsepower": "fast"
+}

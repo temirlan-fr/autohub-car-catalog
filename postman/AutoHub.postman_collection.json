@@ -1,0 +1,93 @@
+{
+  "info": {
+    "name": "AutoHub — Car Catalog API",
+    "description": "Assignment 1 requests: normal routes and every error case (400, 404, 405).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3000" }
+  ],
+  "item": [
+    {
+      "name": "1. GET all cars (200)",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/cars" }
+    },
+    {
+      "name": "2. GET filter by brand (200)",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/cars?brand=BMW" }
+    },
+    {
+      "name": "3. GET filter with no matches (200, [])",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/cars?brand=Lada" }
+    },
+    {
+      "name": "4. GET one car by id (200)",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/cars/3e8b1f0a-9c4d-4d27-b6a2-7f1e5c9a0b33" }
+    },
+    {
+      "name": "5. POST create car (201)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"brand\": \"Audi\",\n  \"model\": \"RS 6 Avant\",\n  \"year\": 2024,\n  \"priceUsd\": 125000,\n  \"bodyType\": \"wagon\",\n  \"fuelType\": \"petrol\",\n  \"horsepower\": 621,\n  \"inStock\": true,\n  \"colors\": [\"grey\", \"black\"]\n}"
+        },
+        "url": "{{baseUrl}}/api/cars"
+      }
+    },
+    {
+      "name": "ERR 400 invalid JSON",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{ \"brand\": \"Audi\", " },
+        "url": "{{baseUrl}}/api/cars"
+      }
+    },
+    {
+      "name": "ERR 400 missing field",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"brand\": \"Audi\",\n  \"year\": 2024,\n  \"priceUsd\": 125000,\n  \"bodyType\": \"wagon\",\n  \"fuelType\": \"petrol\",\n  \"horsepower\": 621\n}"
+        },
+        "url": "{{baseUrl}}/api/cars"
+      }
+    },
+    {
+      "name": "ERR 400 wrong values (negative price, year 1500)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"brand\": \"Audi\",\n  \"model\": \"A4\",\n  \"year\": 1500,\n  \"priceUsd\": -100,\n  \"bodyType\": \"spaceship\",\n  \"fuelType\": \"petrol\",\n  \"horsepower\": \"fast\"\n}"
+        },
+        "url": "{{baseUrl}}/api/cars"
+      }
+    },
+    {
+      "name": "ERR 404 unknown id",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/cars/42" }
+    },
+    {
+      "name": "ERR 405 wrong method (DELETE)",
+      "request": { "method": "DELETE", "url": "{{baseUrl}}/api/cars" }
+    },
+    {
+      "name": "ERR 405 wrong method on id (PUT)",
+      "request": { "method": "PUT", "url": "{{baseUrl}}/api/cars/42" }
+    },
+    {
+      "name": "ERR 404 unknown API path",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/trucks" }
+    },
+    {
+      "name": "ERR 404 unknown page (HTML)",
+      "request": { "method": "GET", "url": "{{baseUrl}}/garage" }
+    }
+  ]
+}
