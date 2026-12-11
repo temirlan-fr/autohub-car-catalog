@@ -1,4 +1,4 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
@@ -10,6 +10,7 @@ async function readCars() {
     return JSON.parse(text);
   } catch (error) {
     if (error.code === 'ENOENT') {
+      await mkdir('data', { recursive: true });
       await writeFile(DATA_FILE, '[]');
       return [];
     }

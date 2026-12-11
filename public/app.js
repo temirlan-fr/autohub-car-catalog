@@ -83,7 +83,7 @@ form.addEventListener('submit', async (event) => {
   });
   const data = await res.json();
 
-  if (res.status === 400) {
+  if (!res.ok) {
     message.textContent = data.error;
     message.className = 'error';
     return;
@@ -93,6 +93,7 @@ form.addEventListener('submit', async (event) => {
   message.className = 'success';
   form.reset();
   await loadBrands();
+  brandFilter.value = '';
   await loadCars();
 });
 

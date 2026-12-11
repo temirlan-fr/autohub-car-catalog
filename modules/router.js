@@ -31,8 +31,8 @@ function validateCar(car) {
   if (typeof car.model !== 'string' || car.model.trim() === '') {
     return 'model is required';
   }
-  if (typeof car.year !== 'number' || car.year < 1900 || car.year > 2027) {
-    return 'year must be a number from 1900 to 2027';
+  if (!Number.isInteger(car.year) || car.year < 1900 || car.year > 2027) {
+    return 'year must be a whole number from 1900 to 2027';
   }
   if (typeof car.priceUsd !== 'number' || car.priceUsd <= 0) {
     return 'priceUsd must be a number greater than 0';
