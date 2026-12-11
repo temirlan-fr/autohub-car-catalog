@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoHub - Car Catalog</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>AutoHub</h1>
+    <p>Car catalog</p>
+  </header>
+
+  <main>
+    <section class="cars">
+      <div class="top">
+        <h2>Cars</h2>
+        <label>
+          Brand:
+          <select id="brand-filter">
+            <option value="">All brands</option>
+          </select>
+        </label>
+      </div>
+      <div id="car-list"></div>
+    </section>
+
+    <section class="add">
+      <h2>Add a car</h2>
+      <form id="car-form">
+        <label>Brand <input name="brand" type="text"></label>
+        <label>Model <input name="model" type="text"></label>
+        <label>Year <input name="year" type="number"></label>
+        <label>Price (USD) <input name="priceUsd" type="number"></label>
+        <label>Body type
+          <select name="bodyType">
+            <option value="">Choose</option>
+            <option value="sedan">sedan</option>
+            <option value="suv">suv</option>
+            <option value="coupe">coupe</option>
+            <option value="crossover">crossover</option>
+            <option value="hatchback">hatchback</option>
+            <option value="wagon">wagon</option>
+          </select>
+        </label>
+        <label>Fuel type
+          <select name="fuelType">
+            <option value="">Choose</option>
+            <option value="petrol">petrol</option>
+            <option value="diesel">diesel</option>
+            <option value="hybrid">hybrid</option>
+            <option value="electric">electric</option>
+          </select>
+        </label>
+        <label>Horsepower <input name="horsepower" type="number"></label>
+        <label>Colors (comma separated) <input name="colors" type="text"></label>
+        <label class="checkbox"><input name="inStock" type="checkbox" checked> In stock</label>
+        <button type="submit">Add car</button>
+        <p id="message"></p>
+      </form>
+    </section>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  color: #222;
+}
+
+header {
+  background: #1f2937;
+  color: white;
+  padding: 15px 30px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header p {
+  margin: 5px 0 0;
+  color: #ccc;
+}
+
+main {
+  display: flex;
+  gap: 30px;
+  padding: 20px 30px;
+  align-items: flex-start;
+}
+
+.cars {
+  flex: 1;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#car-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.card h3 {
+  margin: 0 0 5px;
+}
+
+.card .brand {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+.card .price {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.card p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.add {
+  width: 320px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px 20px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+form input,
+form select {
+  display: block;
+  width: 100%;
+  padding: 6px;
+  margin-top: 3px;
+  box-sizing: border-box;
+}
+
+form .checkbox input {
+  display: inline;
+  width: auto;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #c0392b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a93226;
+}
+
+.error {
+  color: #c0392b;
+}
+
+.success {
+  color: green;
+}
