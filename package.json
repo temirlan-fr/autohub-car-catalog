@@ -1,0 +1,17 @@
+{
+  "name": "autohub",
+  "version": "1.0.0",
+  "description": "AutoHub Car Catalog. Assignment 1. Node.js server without frameworks, only built-in modules.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["nodejs", "http", "cars"],
+  "author": "Temirlan Bolat",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20"
+  }
+}
