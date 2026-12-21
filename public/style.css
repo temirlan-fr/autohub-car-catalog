@@ -31,10 +31,52 @@ main {
   flex: 1;
 }
 
-.top {
+.stats {
   display: flex;
-  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px 40px;
+  padding: 12px 30px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.controls label {
+  margin: 0;
+}
+
+.controls button,
+.buttons button,
+.pages button {
+  width: auto;
+  padding: 7px 12px;
+  font-size: 14px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.buttons button {
+  padding: 5px 8px;
+  font-size: 13px;
+}
+
+.pages {
+  display: flex;
+  gap: 15px;
   align-items: center;
+  justify-content: center;
+  margin-top: 20px;
 }
 
 #car-list {
@@ -119,4 +161,32 @@ button:hover {
 
 .success {
   color: green;
+}
+
+button:disabled {
+  background: #aaa;
+  cursor: default;
+}
+
+#cancel-edit {
+  margin-top: 8px;
+  background: #555;
+}
+
+dialog {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px 30px;
+}
+
+@media (max-width: 800px) {
+  main {
+    flex-direction: column;
+  }
+
+  .cars,
+  .add {
+    width: 100%;
+    box-sizing: border-box;
+  }
 }
