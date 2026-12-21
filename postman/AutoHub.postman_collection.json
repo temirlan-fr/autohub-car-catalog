@@ -1,93 +1,183 @@
 {
   "info": {
-    "name": "AutoHub — Car Catalog API",
-    "description": "Assignment 1 requests: normal routes and every error case (400, 404, 405).",
+    "name": "AutoHub Assignment 2",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
-    { "key": "baseUrl", "value": "http://localhost:3000" }
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
   ],
   "item": [
     {
-      "name": "1. GET all cars (200)",
-      "request": { "method": "GET", "url": "{{baseUrl}}/api/cars" }
+      "name": "GET all cars (200)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/cars"
+      }
     },
     {
-      "name": "2. GET filter by brand (200)",
-      "request": { "method": "GET", "url": "{{baseUrl}}/api/cars?brand=BMW" }
+      "name": "GET all query parameters together (200)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/cars?brand=Toyota&search=r&sort=year&order=desc&page=1&limit=2"
+      }
     },
     {
-      "name": "3. GET filter with no matches (200, [])",
-      "request": { "method": "GET", "url": "{{baseUrl}}/api/cars?brand=Lada" }
+      "name": "GET no matches (200)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/cars?search=lada"
+      }
     },
     {
-      "name": "4. GET one car by id (200)",
-      "request": { "method": "GET", "url": "{{baseUrl}}/api/cars/3e8b1f0a-9c4d-4d27-b6a2-7f1e5c9a0b33" }
+      "name": "GET one car (200)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/cars/3e8b1f0a-9c4d-4d27-b6a2-7f1e5c9a0b33"
+      }
     },
     {
-      "name": "5. POST create car (201)",
+      "name": "GET statistics (200)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/cars/stats"
+      }
+    },
+    {
+      "name": "POST create car (201)",
       "request": {
         "method": "POST",
-        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/cars",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"brand\": \"Audi\",\n  \"model\": \"RS 6 Avant\",\n  \"year\": 2024,\n  \"priceUsd\": 125000,\n  \"bodyType\": \"wagon\",\n  \"fuelType\": \"petrol\",\n  \"horsepower\": 621,\n  \"inStock\": true,\n  \"colors\": [\"grey\", \"black\"]\n}"
-        },
-        "url": "{{baseUrl}}/api/cars"
+          "raw": "{\n  \"brand\": \"Toyota\",\n  \"model\": \"Supra GR\",\n  \"year\": 2024,\n  \"priceUsd\": 58000,\n  \"bodyType\": \"coupe\",\n  \"fuelType\": \"petrol\",\n  \"horsepower\": 382,\n  \"inStock\": true,\n  \"colors\": [\n    \"red\",\n    \"white\"\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "PUT replace car (200)",
+      "request": {
+        "method": "PUT",
+        "url": "{{baseUrl}}/api/cars/3e8b1f0a-9c4d-4d27-b6a2-7f1e5c9a0b33",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"brand\": \"Tesla\",\n  \"model\": \"Model 3 Performance\",\n  \"year\": 2024,\n  \"priceUsd\": 58000,\n  \"bodyType\": \"sedan\",\n  \"fuelType\": \"electric\",\n  \"horsepower\": 382,\n  \"inStock\": true,\n  \"colors\": [\n    \"red\",\n    \"white\"\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "PATCH change price (200)",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/api/cars/3e8b1f0a-9c4d-4d27-b6a2-7f1e5c9a0b33",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"priceUsd\": 45000\n}"
+        }
+      }
+    },
+    {
+      "name": "POST sell car (200)",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/cars/3e8b1f0a-9c4d-4d27-b6a2-7f1e5c9a0b33/sell"
+      }
+    },
+    {
+      "name": "DELETE car (204)",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/cars/3e8b1f0a-9c4d-4d27-b6a2-7f1e5c9a0b33"
       }
     },
     {
       "name": "ERR 400 invalid JSON",
       "request": {
         "method": "POST",
-        "header": [{ "key": "Content-Type", "value": "application/json" }],
-        "body": { "mode": "raw", "raw": "{ \"brand\": \"Audi\", " },
-        "url": "{{baseUrl}}/api/cars"
+        "url": "{{baseUrl}}/api/cars",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"brand\": \"Audi\", \"model\": "
+        }
       }
     },
     {
-      "name": "ERR 400 missing field",
+      "name": "ERR 400 validation",
       "request": {
         "method": "POST",
-        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/cars",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"brand\": \"Audi\",\n  \"year\": 2024,\n  \"priceUsd\": 125000,\n  \"bodyType\": \"wagon\",\n  \"fuelType\": \"petrol\",\n  \"horsepower\": 621\n}"
-        },
-        "url": "{{baseUrl}}/api/cars"
+          "raw": "{\n  \"id\": \"42\",\n  \"brand\": \"\",\n  \"year\": 1500,\n  \"priceUsd\": -100,\n  \"bodyType\": \"spaceship\",\n  \"fuelType\": \"petrol\",\n  \"horsepower\": \"fast\"\n}"
+        }
       }
     },
     {
-      "name": "ERR 400 wrong values (negative price, year 1500)",
+      "name": "ERR 400 query",
       "request": {
-        "method": "POST",
-        "header": [{ "key": "Content-Type", "value": "application/json" }],
-        "body": {
-          "mode": "raw",
-          "raw": "{\n  \"brand\": \"Audi\",\n  \"model\": \"A4\",\n  \"year\": 1500,\n  \"priceUsd\": -100,\n  \"bodyType\": \"spaceship\",\n  \"fuelType\": \"petrol\",\n  \"horsepower\": \"fast\"\n}"
-        },
-        "url": "{{baseUrl}}/api/cars"
+        "method": "GET",
+        "url": "{{baseUrl}}/api/cars?sort=color&page=0"
       }
     },
     {
       "name": "ERR 404 unknown id",
-      "request": { "method": "GET", "url": "{{baseUrl}}/api/cars/42" }
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/cars/42"
+      }
     },
     {
-      "name": "ERR 405 wrong method (DELETE)",
-      "request": { "method": "DELETE", "url": "{{baseUrl}}/api/cars" }
+      "name": "ERR 405 wrong method",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/cars"
+      }
     },
     {
-      "name": "ERR 405 wrong method on id (PUT)",
-      "request": { "method": "PUT", "url": "{{baseUrl}}/api/cars/42" }
+      "name": "ERR 409 car is not in stock",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/cars/a7d2c4b8-6e1f-4a93-8c55-2b9e0f3d7c22/sell"
+      }
     },
     {
-      "name": "ERR 404 unknown API path",
-      "request": { "method": "GET", "url": "{{baseUrl}}/api/trucks" }
-    },
-    {
-      "name": "ERR 404 unknown page (HTML)",
-      "request": { "method": "GET", "url": "{{baseUrl}}/garage" }
+      "name": "ERR 404 unknown path",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/trucks"
+      }
     }
   ]
 }

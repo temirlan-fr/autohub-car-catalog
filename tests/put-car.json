@@ -1,0 +1,14 @@
+{
+  "brand": "Toyota",
+  "model": "Supra GR Premium",
+  "year": 2024,
+  "priceUsd": 61000,
+  "bodyType": "coupe",
+  "fuelType": "petrol",
+  "horsepower": 382,
+  "inStock": true,
+  "colors": [
+    "red",
+    "white"
+  ]
+}

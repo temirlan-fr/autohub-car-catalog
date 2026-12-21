@@ -1,6 +1,6 @@
 {
-  "brand": "Audi",
-  "model": "A4",
+  "id": "42",
+  "brand": "",
   "year": 1500,
   "priceUsd": -100,
   "bodyType": "spaceship",
