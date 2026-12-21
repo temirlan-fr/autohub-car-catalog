@@ -9,7 +9,11 @@
     "fuelType": "petrol",
     "horsepower": 203,
     "inStock": true,
-    "colors": ["white", "black", "silver"],
+    "colors": [
+      "white",
+      "black",
+      "silver"
+    ],
     "addedAt": "2026-09-01"
   },
   {
@@ -22,7 +26,10 @@
     "fuelType": "hybrid",
     "horsepower": 717,
     "inStock": false,
-    "colors": ["blue", "black"],
+    "colors": [
+      "blue",
+      "black"
+    ],
     "addedAt": "2026-09-14"
   },
   {
@@ -35,7 +42,11 @@
     "fuelType": "electric",
     "horsepower": 394,
     "inStock": true,
-    "colors": ["white", "red", "grey"],
+    "colors": [
+      "white",
+      "red",
+      "grey"
+    ],
     "addedAt": "2026-10-02"
   },
   {
@@ -48,7 +59,11 @@
     "fuelType": "petrol",
     "horsepower": 473,
     "inStock": true,
-    "colors": ["yellow", "black", "white"],
+    "colors": [
+      "yellow",
+      "black",
+      "white"
+    ],
     "addedAt": "2026-10-10"
   },
   {
@@ -61,7 +76,10 @@
     "fuelType": "petrol",
     "horsepower": 577,
     "inStock": false,
-    "colors": ["black", "green"],
+    "colors": [
+      "black",
+      "green"
+    ],
     "addedAt": "2026-10-21"
   },
   {
@@ -74,7 +92,11 @@
     "fuelType": "petrol",
     "horsepower": 187,
     "inStock": true,
-    "colors": ["grey", "white", "blue"],
+    "colors": [
+      "grey",
+      "white",
+      "blue"
+    ],
     "addedAt": "2026-11-03"
   },
   {
@@ -87,7 +109,10 @@
     "fuelType": "diesel",
     "horsepower": 304,
     "inStock": true,
-    "colors": ["black", "white"],
+    "colors": [
+      "black",
+      "white"
+    ],
     "addedAt": "2026-11-12"
   },
   {
@@ -100,7 +125,11 @@
     "fuelType": "petrol",
     "horsepower": 480,
     "inStock": true,
-    "colors": ["red", "orange", "black"],
+    "colors": [
+      "red",
+      "orange",
+      "black"
+    ],
     "addedAt": "2026-11-20"
   },
   {
@@ -113,7 +142,10 @@
     "fuelType": "electric",
     "horsepower": 576,
     "inStock": false,
-    "colors": ["green", "white"],
+    "colors": [
+      "green",
+      "white"
+    ],
     "addedAt": "2026-12-01"
   },
   {
@@ -126,7 +158,203 @@
     "fuelType": "petrol",
     "horsepower": 375,
     "inStock": true,
-    "colors": ["white", "blue", "black"],
+    "colors": [
+      "white",
+      "blue",
+      "black"
+    ],
     "addedAt": "2026-12-05"
+  },
+  {
+    "id": "ef6b579f-6181-434b-a6d5-217bb625309a",
+    "brand": "Audi",
+    "model": "A6 45 TFSI",
+    "year": 2023,
+    "priceUsd": 57900,
+    "bodyType": "sedan",
+    "fuelType": "petrol",
+    "horsepower": 261,
+    "inStock": true,
+    "colors": [
+      "black",
+      "grey"
+    ],
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "8b55fd5c-a4b3-48f6-be08-1f2922de0a1c",
+    "brand": "Lexus",
+    "model": "RX 350",
+    "year": 2024,
+    "priceUsd": 49950,
+    "bodyType": "suv",
+    "fuelType": "petrol",
+    "horsepower": 275,
+    "inStock": true,
+    "colors": [
+      "white",
+      "silver"
+    ],
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "512e45db-b79b-4091-ae82-524da2612d40",
+    "brand": "Nissan",
+    "model": "Leaf",
+    "year": 2023,
+    "priceUsd": 28140,
+    "bodyType": "hatchback",
+    "fuelType": "electric",
+    "horsepower": 147,
+    "inStock": true,
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "addedAt": "2026-12-08"
+  },
+  {
+    "id": "80eb0cc8-ab14-4f6f-9dc5-1b8d6b4514f3",
+    "brand": "Volkswagen",
+    "model": "Golf GTI",
+    "year": 2024,
+    "priceUsd": 32500,
+    "bodyType": "hatchback",
+    "fuelType": "petrol",
+    "horsepower": 241,
+    "inStock": true,
+    "colors": [
+      "red",
+      "white"
+    ],
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "7cd221f7-92c9-4a3a-9653-91c556c819f4",
+    "brand": "Honda",
+    "model": "Civic Sport",
+    "year": 2023,
+    "priceUsd": 26650,
+    "bodyType": "sedan",
+    "fuelType": "petrol",
+    "horsepower": 158,
+    "inStock": false,
+    "colors": [
+      "black",
+      "blue"
+    ],
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "c8549a87-fdd1-4b2c-8204-e19d20a5b0a0",
+    "brand": "Mazda",
+    "model": "CX-5",
+    "year": 2024,
+    "priceUsd": 29300,
+    "bodyType": "crossover",
+    "fuelType": "petrol",
+    "horsepower": 187,
+    "inStock": true,
+    "colors": [
+      "red",
+      "grey"
+    ],
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "8e88c4cc-1402-4552-a3ab-5bd4ca349bd7",
+    "brand": "Subaru",
+    "model": "Outback",
+    "year": 2023,
+    "priceUsd": 28895,
+    "bodyType": "wagon",
+    "fuelType": "petrol",
+    "horsepower": 182,
+    "inStock": true,
+    "colors": [
+      "green",
+      "white"
+    ],
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "853b6f78-ca22-488b-aa91-293fcc267d5e",
+    "brand": "Volvo",
+    "model": "XC60 Recharge",
+    "year": 2024,
+    "priceUsd": 57900,
+    "bodyType": "suv",
+    "fuelType": "hybrid",
+    "horsepower": 455,
+    "inStock": true,
+    "colors": [
+      "black",
+      "silver"
+    ],
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "a24e467d-d825-4f19-a12a-dc9ed16b9ed2",
+    "brand": "Hyundai",
+    "model": "Ioniq 5",
+    "year": 2024,
+    "priceUsd": 41800,
+    "bodyType": "crossover",
+    "fuelType": "electric",
+    "horsepower": 225,
+    "inStock": true,
+    "colors": [
+      "white",
+      "grey"
+    ],
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "85b614be-a212-425d-ae46-8835a971f9fd",
+    "brand": "Kia",
+    "model": "Sportage",
+    "year": 2023,
+    "priceUsd": 26990,
+    "bodyType": "suv",
+    "fuelType": "petrol",
+    "horsepower": 187,
+    "inStock": true,
+    "colors": [
+      "white",
+      "black"
+    ],
+    "addedAt": "2026-12-15"
+  },
+  {
+    "id": "ec231eca-9bad-42ff-bfce-543a0e081aec",
+    "brand": "Toyota",
+    "model": "RAV4 Hybrid",
+    "year": 2024,
+    "priceUsd": 32825,
+    "bodyType": "suv",
+    "fuelType": "hybrid",
+    "horsepower": 219,
+    "inStock": true,
+    "colors": [
+      "silver",
+      "blue"
+    ],
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "8176bacd-d71a-4729-b373-dddadb9b7cdc",
+    "brand": "Ford",
+    "model": "F-150 Lariat",
+    "year": 2022,
+    "priceUsd": 54000,
+    "bodyType": "pickup",
+    "fuelType": "petrol",
+    "horsepower": 400,
+    "inStock": false,
+    "colors": [
+      "black",
+      "red"
+    ],
+    "addedAt": "2026-12-17"
   }
 ]
